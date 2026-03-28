@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chap 49-52</title>
+    <link rel="stylesheet" href="chap 49-52.css">
+</head>
+
+<body>
+    <!--question 2-->
+    <p id="pera"> Suppose in your webpage there is content area in which
+        you have entered your item details, but user can only see
+        some details on first look. When... <a href="#" onclick=expand()>click for read full pera</a></p>
+    <!--question 3-->
+    <h2>Student Form</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="text" id="age" placeholder="Enter Age">
+<input type="text" id="course" placeholder="Enter Course">
+
+<br>
+
+<button onclick="addStudent()">Add</button>
+<button id="updateBtn" onclick="updateStudent()">Update</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Course</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+<!--question 1-->
+<h2>Signup Form</h2>
+
+Name: <br>
+<input type="text" id="name"><br><br>
+
+Email: <br>
+<input type="text" id="email"><br><br>
+
+Password: <br>
+<input type="password" id="password"><br><br>
+
+<button onclick="showData()">Submit</button>
+
+<h3>Submitted Data:</h3>
+<p id="result"></p>
+    <script src="chap 49-52.js"></script>
+</body>
+
+</html>
